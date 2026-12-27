@@ -1,16 +1,23 @@
-## Hi there 👋
+## 💼 Professional Experience
 
-<!--
-**BejjamDinesh/BejjamDinesh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### .NET Developer — APTOnline
 
-Here are some ideas to get you started:
+Worked on enterprise-level application development using Microsoft technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Technologies & Responsibilities**
+
+- C# and ASP.NET
+- ASP.NET Core / Web API
+- SQL Server
+- Angular
+- REST API development and integration
+- Application deployment and maintenance
+
+**Key Contributions**
+
+- Developed and enhanced application features.
+- Implemented backend business logic and API integrations.
+- Worked with SQL Server queries and database operations.
+- Supported application maintenance, debugging, and issue resolution.
+
+*Note: Project descriptions are generalized to respect company confidentiality.*
